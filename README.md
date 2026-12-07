@@ -1,5 +1,3 @@
-# Ilham Fauzi
-
 ### Software Development Engineer in Test · QA Automation Engineer
 
 I build and maintain test automation for web, Android, and iOS applications, with experience in digital banking and financial services. My focus is reliable tests, maintainable frameworks, and useful feedback throughout the delivery process.
